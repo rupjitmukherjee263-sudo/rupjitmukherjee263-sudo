@@ -1,5 +1,19 @@
 # 💫 About Me:
-I'm currently working on several projects including a GPS-enabled safety shoe.<br>I'm looking to collaborate on part-time,full time,on-site,wfh and am open to any kind of internships -"paid or unpaid".<br>I'm looking for help with any building my profile to be job ready.<br>i'm currently leaarning 3D Modelling on Solidworks, C, Python and Java for AI and ML,networking in LT SPICE, MATLAB and simulation in MATLAB and i have hans on experience on arduino based projects<br>Hardware based and matlab projects<br>
+🎓 B.Tech student in Electronics & Communication Engineering
+
+🚀 Founder of Hermes — a GPS-enabled smart safety shoe for emergency protection
+
+🛠 I build IoT + embedded systems using Arduino, ESP32, sensors, and mobile apps
+
+🤖 Exploring AI + Edge Computing (Jetson Nano) for real-world problem solving
+
+📱 Developed apps for public safety, healthcare, and civic issue detection
+
+🧠 Strong interest in signal processing, electronics, and hardware–software integration
+
+🏆 Active in hackathons, robotics events, and tech fests (including IIT Kharagpur – Kshitij)
+
+🎯 My goal is to create technology that is practical, impactful, and life-saving<br>
 
 
 ## 🌐 Socials:
